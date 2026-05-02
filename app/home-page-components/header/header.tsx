@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import React from "react";
 // @ts-ignore
 import { LayoutDashboard } from "lucide-react";
+import AppLogo from "@/app/components/app-logo";
 
 function NavBarHeader() {
   const { data: session } = useSession();
@@ -17,7 +18,7 @@ function NavBarHeader() {
       <NavBar2
         isSticky={false}
         leftAddon={<ModeToggle />}
-        domain={{ name: "Free Fact", logo: <LayoutDashboard /> }}
+        domain={{ name: "Free Fact", logo: <AppLogo /> }}
         authLinks={{
           register: {
             isVisible: user ? false : true,
